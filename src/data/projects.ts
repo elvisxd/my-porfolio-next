@@ -185,12 +185,12 @@ const projectsData: TranslatableProject[] = [
       es: "API REST NestJS",
     },
     description: {
-      en: "A robust and scalable REST API built with NestJS and PostgreSQL. This API features comprehensive CRUD operations, authentication, data validation, and follows best practices for enterprise-level applications. The application is deployed on Railway with PostgreSQL database integration, offering high performance and reliability. Built with TypeScript for type safety and includes automated testing, API documentation with Swagger, and proper error handling.",
-      es: "Una API REST robusta y escalable construida con NestJS y PostgreSQL. Esta API incluye operaciones CRUD completas, autenticación, validación de datos y sigue las mejores prácticas para aplicaciones de nivel empresarial. La aplicación está desplegada en Railway con integración de base de datos PostgreSQL, ofreciendo alto rendimiento y confiabilidad. Construida con TypeScript para seguridad de tipos e incluye pruebas automatizadas, documentación de API con Swagger y manejo adecuado de errores.",
+      en: "A robust and scalable REST API built with NestJS and PostgreSQL. This API features comprehensive CRUD operations, authentication, data validation, and follows best practices for enterprise-level applications. The application was deployed on Railway with PostgreSQL database integration, offering high performance and reliability. Built with TypeScript for type safety and includes automated testing, API documentation with Swagger, and proper error handling.",
+      es: "Una API REST robusta y escalable construida con NestJS y PostgreSQL. Esta API incluye operaciones CRUD completas, autenticación, validación de datos y sigue las mejores prácticas para aplicaciones de nivel empresarial. La aplicación estuvo desplegada en Railway con integración de base de datos PostgreSQL, ofreciendo alto rendimiento y confiabilidad. Construida con TypeScript para seguridad de tipos e incluye pruebas automatizadas, documentación de API con Swagger y manejo adecuado de errores.",
     },
     shortDescription: {
-      en: "A scalable REST API built with NestJS, PostgreSQL, and deployed on Railway.",
-      es: "Una API REST escalable construida con NestJS, PostgreSQL y desplegada en Railway.",
+      en: "A scalable REST API built with NestJS and PostgreSQL.",
+      es: "Una API REST escalable construida con NestJS y PostgreSQL.",
     },
     imageSrc: imageNestjsApi.src as unknown as string,
     technologies: [
@@ -200,7 +200,7 @@ const projectsData: TranslatableProject[] = [
       { name: "Railway", color: "#0B0D0E" },
       { name: "Swagger", color: "#85EA2D" },
     ],
-    liveLink: "https://restapi-production-ac90.up.railway.app/",
+    liveLink: "",
     codeLink: "#",
     status: "Completed",
     featured: true,
